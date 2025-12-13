@@ -1,7 +1,7 @@
 from selenium.webdriver.common.by import By
 
-from pythonsel.pageobject.shop import ShopPage
-from pythonsel.utils.browser import BrowserUtil
+from pageobject.shop import ShopPage
+from utils.browser import BrowserUtil
 
 
 class LoginPage(BrowserUtil):

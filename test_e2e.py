@@ -1,14 +1,6 @@
 import json
-import time
-
 import pytest
-from selenium.webdriver.common.by import By
-from selenium.webdriver.support import expected_conditions
-from selenium.webdriver.support.wait import WebDriverWait
-
-from pythonsel.pageobject.checkConfirm import CheckConfirm
-from pythonsel.pageobject.login import LoginPage
-from pythonsel.pageobject.shop import ShopPage
+from pageobject.login import LoginPage
 
 test_data = 'data/test_e2e_data.json'
 with open(test_data) as f:

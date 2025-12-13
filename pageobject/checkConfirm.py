@@ -2,7 +2,7 @@ from selenium.webdriver.common.by import By
 from selenium.webdriver.support import expected_conditions
 from selenium.webdriver.support.wait import WebDriverWait
 
-from pythonsel.utils.browser import BrowserUtil
+from utils.browser import BrowserUtil
 
 
 class CheckConfirm(BrowserUtil):
